@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="v logo.jpeg" type="image/x-icon">
+  
+</head>
+<body>
+    <nav>
+        <div class="navbar container flex">
+            <div id="logo">
+                <a href="#">
+                    <img src="v logo.jpeg" alt="">
+                </a> 
+                <h1 id="header">Vaibhav news</h1>
+            </div> <!--logo end-->
+            <div id="topics">
+                <ul>
+                    <li id="POLITICS"><a class="nav-item" href="#" id="politics"
+                        onclick="onNavitemClick('politics')">Politics</a></li>
+
+                        <li id="IPL"><a class="nav-item" href="#" id="ipl"
+                        onclick="onNavitemClick('ipl')">IPL</a></li>
+
+                        <li id="FINANCE"><a class="nav-item" href="#" id="Finance"
+                        onclick="onNavitemClick('finance')">Finance</a></li>
+
+                        <li id="TECHNOLOGY"><a class="nav-item" href="#" id="Technology"
+                        onclick="onNavitemClick('technology')">Technology</a></li>
+                </ul>
+            </div>
+            <div id="search">
+                <input type="text" id="searchInput" placeholder="e.g. M.S Dhoni">
+                <button id="searchBtn">Search</button>
+            </div>
+        </div> <!--navvbar end-->
+    </nav>
+
+    <main>
+        <div class="cards-container container flex" id="cards-container">
+
+        </div>
+    </main>
+
+    <template id="template-news-card">
+        <div class="card">
+            <div class="card-header">
+                <img src="v logo.jpeg" alt="news-image" id="news-img">
+            </div>
+            <div class="card-content">
+                <h3 id="news-title">Title</h3>
+                <h6 id="news-src" class="news-src">VK news 20/04/2026</h6>
+                <p class="news-desc" id="news-desc">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis totam modi, culpa ut explicabo quae id iusto? Repellendus, iste dolores.
+                </p>
+            </div>
+        </div>
+    </template>
+
+    <script src="script.js"></script>
+</body>
+</html>
